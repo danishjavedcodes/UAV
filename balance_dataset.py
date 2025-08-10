@@ -9,6 +9,8 @@ from pathlib import Path
 import argparse
 from data_preparation import ClassBalancedAugmentation, create_balanced_dataset_yaml
 
+import utils.transport
+import utils.session
 def main():
     parser = argparse.ArgumentParser(description='Balance dataset classes')
     parser.add_argument('--dataset_path', type=str, default='./dataset', 
